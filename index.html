@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Student List</h2>
+<ul>
+{% for student in students %}
+<li>{{ student.name }} - {{ student.email }}</li>
+{% endfor %}
+</ul>
+</body>
+</html>
